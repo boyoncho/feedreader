@@ -13,7 +13,8 @@
   "license": "ISC",
   "author": "",
   "type": "commonjs",
-  "main": "index.js",
+  "main": "dist/feedreader.js",
+  "types": "dist/feedreader.d.ts",
   "bin": {
     "feedreader": "./dist/cli.js"
   },
